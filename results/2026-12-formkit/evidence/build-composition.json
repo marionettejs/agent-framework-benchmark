@@ -1,0 +1,106 @@
+{
+  "vue": {
+    "raw": 174041,
+    "gzip": 60572,
+    "brotli": 54196,
+    "sha256": "06c3e5d79e0d6e7bc2eb2b388d2d02276d0583b8a44b48b07e7000da93ceafd4",
+    "formKitCoreModules": 1,
+    "engines": {
+      "vue": true,
+      "react": false,
+      "mn": false
+    },
+    "modules": [
+      "@formkit/core/dist/index.mjs",
+      "@formkit/dev/dist/index.mjs",
+      "@formkit/i18n/dist/index.mjs",
+      "@formkit/inputs/dist/index.mjs",
+      "@formkit/observer/dist/index.mjs",
+      "@formkit/rules/dist/index.mjs",
+      "@formkit/themes/dist/index.mjs",
+      "@formkit/utils/dist/index.mjs",
+      "@formkit/validation/dist/index.mjs",
+      "@formkit/vue/dist/index.mjs",
+      "@vue/reactivity/dist/reactivity.esm-bundler.js",
+      "@vue/runtime-core/dist/runtime-core.esm-bundler.js",
+      "@vue/runtime-dom/dist/runtime-dom.esm-bundler.js",
+      "@vue/shared/dist/shared.esm-bundler.js",
+      "xstate/dist/raise-effbee0c.esm.js",
+      "xstate/dist/xstate-actors.esm.js",
+      "xstate/dist/xstate-dev.esm.js"
+    ]
+  },
+  "react": {
+    "raw": 338767,
+    "gzip": 106043,
+    "brotli": 92090,
+    "sha256": "fa0197af4f73a0e03cb75cdbca18eaefd0b0018f3533eb8158955fce89e26fee",
+    "formKitCoreModules": 1,
+    "engines": {
+      "vue": false,
+      "react": true,
+      "mn": false
+    },
+    "modules": [
+      "@formkit/core/dist/index.mjs",
+      "@formkit/dev/dist/index.mjs",
+      "@formkit/i18n/dist/index.mjs",
+      "@formkit/inputs/dist/index.mjs",
+      "@formkit/observer/dist/index.mjs",
+      "@formkit/react/dist/index.mjs",
+      "@formkit/rules/dist/index.mjs",
+      "@formkit/themes/dist/index.mjs",
+      "@formkit/utils/dist/index.mjs",
+      "@formkit/validation/dist/index.mjs",
+      "react-dom/cjs/react-dom-client.production.js",
+      "react-dom/cjs/react-dom.production.js",
+      "react-dom/client.js",
+      "react-dom/index.js",
+      "react/cjs/react-jsx-runtime.production.js",
+      "react/cjs/react.production.js",
+      "react/index.js",
+      "react/jsx-runtime.js",
+      "scheduler/cjs/scheduler.production.js",
+      "scheduler/index.js",
+      "xstate/dist/raise-effbee0c.esm.js",
+      "xstate/dist/xstate-actors.esm.js",
+      "xstate/dist/xstate-dev.esm.js"
+    ]
+  },
+  "mn": {
+    "raw": 258682,
+    "gzip": 81711,
+    "brotli": 71428,
+    "sha256": "baa03d7086b8b85dd7960e2f669dba5da0d70e65d38b1939f90f8059b85ffd06",
+    "formKitCoreModules": 1,
+    "engines": {
+      "vue": false,
+      "react": false,
+      "mn": true
+    },
+    "modules": [
+      "@formkit/core/dist/index.mjs",
+      "@formkit/i18n/dist/index.mjs",
+      "@formkit/inputs/dist/index.mjs",
+      "@formkit/observer/dist/index.mjs",
+      "@formkit/rules/dist/index.mjs",
+      "@formkit/themes/dist/index.mjs",
+      "@formkit/utils/dist/index.mjs",
+      "@formkit/validation/dist/index.mjs",
+      "@mnjs/data/dist/index.js",
+      "@mnjs/formkit/dist/chunks/helper-components-CuP8WenP.js",
+      "@mnjs/formkit/dist/index.js",
+      "@mnjs/html/dist/index.js",
+      "@mnjs/html/dist/marionette-core.js",
+      "@mnjs/html/dist/marionette.js",
+      "@mnjs/html/dist/renderer.js",
+      "@mnjs/html/dist/template.js",
+      "@mnjs/radio/dist/index.js",
+      "@mnjs/utils/dist/index.js",
+      "marionette/dist/marionette.js",
+      "xstate/dist/raise-effbee0c.esm.js",
+      "xstate/dist/xstate-actors.esm.js",
+      "xstate/dist/xstate-dev.esm.js"
+    ]
+  }
+}

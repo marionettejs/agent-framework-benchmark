@@ -1,0 +1,303 @@
+{
+  "runtime": "v24.22.3",
+  "context": "headless FormKit Core, no renderer",
+  "units": "ms",
+  "sizes": [
+    3,
+    30,
+    300
+  ],
+  "warmups": 4,
+  "repeats": 12,
+  "samples": [
+    {
+      "rows": 3,
+      "iteration": 0,
+      "createMs": 0.4602820000000065,
+      "commitMs": 0.029450999999994565,
+      "addRemoveMs": 0.9587420000000009,
+      "destroyMs": 0.23665600000001064
+    },
+    {
+      "rows": 3,
+      "iteration": 1,
+      "createMs": 0.4779800000000023,
+      "commitMs": 0.02869000000001165,
+      "addRemoveMs": 0.1962910000000022,
+      "destroyMs": 1.2385440000000187
+    },
+    {
+      "rows": 3,
+      "iteration": 2,
+      "createMs": 0.9145169999999894,
+      "commitMs": 0.03561600000000453,
+      "addRemoveMs": 0.18245300000000952,
+      "destroyMs": 0.21914999999998486
+    },
+    {
+      "rows": 3,
+      "iteration": 3,
+      "createMs": 1.01592500000001,
+      "commitMs": 0.022466000000008535,
+      "addRemoveMs": 0.18238700000000563,
+      "destroyMs": 0.2435570000000098
+    },
+    {
+      "rows": 3,
+      "iteration": 4,
+      "createMs": 0.8591219999999851,
+      "commitMs": 0.022780999999980622,
+      "addRemoveMs": 0.7709930000000043,
+      "destroyMs": 0.18532600000000343
+    },
+    {
+      "rows": 3,
+      "iteration": 5,
+      "createMs": 0.43181599999999776,
+      "commitMs": 0.018891999999993914,
+      "addRemoveMs": 0.1488740000000064,
+      "destroyMs": 1.8861809999999934
+    },
+    {
+      "rows": 3,
+      "iteration": 6,
+      "createMs": 0.44483799999997586,
+      "commitMs": 0.020496000000008507,
+      "addRemoveMs": 0.5590080000000057,
+      "destroyMs": 0.1219859999999926
+    },
+    {
+      "rows": 3,
+      "iteration": 7,
+      "createMs": 0.40640200000001414,
+      "commitMs": 0.034862000000003945,
+      "addRemoveMs": 0.20407799999998133,
+      "destroyMs": 0.11526299999999878
+    },
+    {
+      "rows": 3,
+      "iteration": 8,
+      "createMs": 2.8821950000000243,
+      "commitMs": 0.02057999999999538,
+      "addRemoveMs": 0.16172199999999748,
+      "destroyMs": 0.1560620000000199
+    },
+    {
+      "rows": 3,
+      "iteration": 9,
+      "createMs": 0.550641000000013,
+      "commitMs": 0.017611999999985528,
+      "addRemoveMs": 0.3250529999999969,
+      "destroyMs": 0.7318549999999959
+    },
+    {
+      "rows": 3,
+      "iteration": 10,
+      "createMs": 1.7457630000000108,
+      "commitMs": 0.1067560000000185,
+      "addRemoveMs": 1.0649970000000053,
+      "destroyMs": 1.701595999999995
+    },
+    {
+      "rows": 3,
+      "iteration": 11,
+      "createMs": 2.07212100000001,
+      "commitMs": 0.059967000000000326,
+      "addRemoveMs": 1.555892,
+      "destroyMs": 0.2615030000000047
+    },
+    {
+      "rows": 30,
+      "iteration": 0,
+      "createMs": 4.9547379999999634,
+      "commitMs": 0.028888999999992393,
+      "addRemoveMs": 0.173800999999969,
+      "destroyMs": 1.3918929999999818
+    },
+    {
+      "rows": 30,
+      "iteration": 1,
+      "createMs": 8.034919000000002,
+      "commitMs": 0.017857999999989715,
+      "addRemoveMs": 0.11813499999999522,
+      "destroyMs": 4.596529000000032
+    },
+    {
+      "rows": 30,
+      "iteration": 2,
+      "createMs": 8.21852100000001,
+      "commitMs": 0.01713399999999865,
+      "addRemoveMs": 0.1590980000000286,
+      "destroyMs": 1.1549509999999827
+    },
+    {
+      "rows": 30,
+      "iteration": 3,
+      "createMs": 4.138934000000006,
+      "commitMs": 0.02965799999998353,
+      "addRemoveMs": 0.19417900000001964,
+      "destroyMs": 2.5747709999999984
+    },
+    {
+      "rows": 30,
+      "iteration": 4,
+      "createMs": 3.939893999999981,
+      "commitMs": 0.027671999999995478,
+      "addRemoveMs": 0.2014759999999569,
+      "destroyMs": 2.7435720000000288
+    },
+    {
+      "rows": 30,
+      "iteration": 5,
+      "createMs": 10.591566,
+      "commitMs": 0.021099999999989905,
+      "addRemoveMs": 0.1292890000000284,
+      "destroyMs": 1.272229999999979
+    },
+    {
+      "rows": 30,
+      "iteration": 6,
+      "createMs": 2.6634839999999826,
+      "commitMs": 0.01974599999999782,
+      "addRemoveMs": 0.11833899999999176,
+      "destroyMs": 1.4471529999999575
+    },
+    {
+      "rows": 30,
+      "iteration": 7,
+      "createMs": 6.03338500000001,
+      "commitMs": 0.019222000000013395,
+      "addRemoveMs": 0.10716099999996231,
+      "destroyMs": 0.9372070000000008
+    },
+    {
+      "rows": 30,
+      "iteration": 8,
+      "createMs": 4.477649999999983,
+      "commitMs": 0.020942999999988388,
+      "addRemoveMs": 0.17779600000000073,
+      "destroyMs": 2.939061000000038
+    },
+    {
+      "rows": 30,
+      "iteration": 9,
+      "createMs": 2.739917000000048,
+      "commitMs": 0.018160000000023047,
+      "addRemoveMs": 0.11188900000001922,
+      "destroyMs": 0.9835639999999444
+    },
+    {
+      "rows": 30,
+      "iteration": 10,
+      "createMs": 3.002692999999965,
+      "commitMs": 0.017387000000042008,
+      "addRemoveMs": 0.14020900000002712,
+      "destroyMs": 0.891873999999973
+    },
+    {
+      "rows": 30,
+      "iteration": 11,
+      "createMs": 3.311121000000014,
+      "commitMs": 0.019345999999984542,
+      "addRemoveMs": 1.9566130000000044,
+      "destroyMs": 1.9777039999999602
+    },
+    {
+      "rows": 300,
+      "iteration": 0,
+      "createMs": 30.188309000000004,
+      "commitMs": 0.03714500000000953,
+      "addRemoveMs": 0.20079000000009728,
+      "destroyMs": 14.002917999999909
+    },
+    {
+      "rows": 300,
+      "iteration": 1,
+      "createMs": 32.55987500000015,
+      "commitMs": 0.03520299999991039,
+      "addRemoveMs": 0.2954819999999927,
+      "destroyMs": 20.699006000000054
+    },
+    {
+      "rows": 300,
+      "iteration": 2,
+      "createMs": 30.047535000000153,
+      "commitMs": 0.04126399999995556,
+      "addRemoveMs": 0.39075099999990925,
+      "destroyMs": 66.1201759999999
+    },
+    {
+      "rows": 300,
+      "iteration": 3,
+      "createMs": 145.78293300000018,
+      "commitMs": 0.041427999999996246,
+      "addRemoveMs": 1.8467930000001616,
+      "destroyMs": 64.36974800000007
+    },
+    {
+      "rows": 300,
+      "iteration": 4,
+      "createMs": 68.79237399999988,
+      "commitMs": 0.03496599999994032,
+      "addRemoveMs": 0.19270200000005389,
+      "destroyMs": 18.392569000000094
+    },
+    {
+      "rows": 300,
+      "iteration": 5,
+      "createMs": 27.558974000000035,
+      "commitMs": 0.0496330000000853,
+      "addRemoveMs": 0.20673500000020795,
+      "destroyMs": 15.045516000000134
+    },
+    {
+      "rows": 300,
+      "iteration": 6,
+      "createMs": 30.8853909999998,
+      "commitMs": 0.03300300000000789,
+      "addRemoveMs": 0.3761340000000928,
+      "destroyMs": 14.184945999999854
+    },
+    {
+      "rows": 300,
+      "iteration": 7,
+      "createMs": 37.409423999999944,
+      "commitMs": 0.03877999999986059,
+      "addRemoveMs": 0.23920600000019476,
+      "destroyMs": 16.090875000000324
+    },
+    {
+      "rows": 300,
+      "iteration": 8,
+      "createMs": 42.894401000000016,
+      "commitMs": 0.03561600000011822,
+      "addRemoveMs": 0.21001399999977366,
+      "destroyMs": 18.296018000000004
+    },
+    {
+      "rows": 300,
+      "iteration": 9,
+      "createMs": 46.55286100000012,
+      "commitMs": 0.03672599999981685,
+      "addRemoveMs": 0.20090699999991557,
+      "destroyMs": 17.357500000000073
+    },
+    {
+      "rows": 300,
+      "iteration": 10,
+      "createMs": 26.361978999999792,
+      "commitMs": 0.04023899999992864,
+      "addRemoveMs": 0.28548300000011295,
+      "destroyMs": 12.919192000000294
+    },
+    {
+      "rows": 300,
+      "iteration": 11,
+      "createMs": 32.38474599999972,
+      "commitMs": 0.04116799999974319,
+      "addRemoveMs": 0.18065000000024156,
+      "destroyMs": 14.946897000000263
+    }
+  ],
+  "failures": []
+}
